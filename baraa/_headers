@@ -1,4 +1,0 @@
-# Netlify: always check for the newest version of every file.
-# (The browser still reuses its copy when nothing changed, so this stays fast.)
-/*
-  Cache-Control: no-cache
