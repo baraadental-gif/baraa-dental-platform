@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>دخول الأدمن · Admin sign in</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1 id="title">دخول الأدمن</h1>
+      <p id="hint">سجّل دخولك لتعدّل الموقع مباشرة من صفحاته.</p>
+      <form id="form">
+        <label><span id="l-email">البريد الإلكتروني</span><input type="email" name="email" autocomplete="username" required dir="ltr" /></label>
+        <label><span id="l-pass">كلمة المرور</span><input type="password" name="password" autocomplete="current-password" required dir="ltr" /></label>
+        <p id="error" role="alert" hidden></p>
+        <button type="submit" id="submit">دخول</button>
+      </form>
+      <a class="back" href="../index.html" id="back">← العودة للموقع</a>
+    </main>
+    <script type="module" src="login.js"></script>
+  </body>
+</html>
